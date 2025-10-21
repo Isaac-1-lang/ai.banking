@@ -1,6 +1,11 @@
 """
 AI Banking Microservice - Main Application
 """
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import uvicorn
 from datetime import datetime
 from fastapi import FastAPI, Request, HTTPException
